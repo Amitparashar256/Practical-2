@@ -1,0 +1,12 @@
+{
+  "name": "rahul-project",
+  "version": "1.0.0",
+  "description": "Rahul's project for Git branching practice",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Rahul",
+  "license": "ISC"
+}
